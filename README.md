@@ -76,6 +76,6 @@ Desenvolvedor de Software com foco em **Engenharia Backend**, construção de **
 ### 📊 Estatísticas no GitHub
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Paulo-Fidelis&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Paulo-Fidelis&layout=compact&langs_count=6&theme=tokyonight" />
+  <img height="165em" src="https://streak-stats.demolab.com?user=Paulo-Fidelis&theme=tokyonight&hide_border=true" />
+  <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Paulo-Fidelis&theme=tokyonight" />
 </div>
